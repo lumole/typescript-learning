@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo 应用</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 Todo 应用</h1>
+
+    <!-- 添加任务表单 -->
+    <div class="add-task">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="输入新任务..."
+        autocomplete="off"
+      >
+      <button id="addBtn">添加</button>
+    </div>
+
+    <!-- 任务列表 -->
+    <div class="task-list" id="taskList">
+      <!-- 任务项会动态插入这里 -->
+    </div>
+
+    <!-- 统计信息 -->
+    <div class="stats" id="stats">
+      总计：0 | 已完成：0 | 未完成：0
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

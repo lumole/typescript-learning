@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    /* 基础配置 */
+    "target": "ES2020",                          // 编译目标版本
+    "module": "commonjs",                        // 模块系统
+    "lib": ["ES2020"],                           // 使用的库
+    "outDir": "./dist",                          // 输出目录
+    "rootDir": "./src",                          // 源码目录
+
+    /* 严格类型检查 */
+    "strict": true,                              // 启用所有严格类型检查
+    "noImplicitAny": true,                       // 不允许隐式 any 类型
+    "strictNullChecks": true,                    // 严格的 null 检查
+
+    /* 模块解析 */
+    "esModuleInterop": true,                     // 允许 ES 模块互操作
+    "skipLibCheck": true,                        // 跳过库文件检查
+    "forceConsistentCasingInFileNames": true,    // 强制文件名大小写一致
+
+    /* 其他选项 */
+    "resolveJsonModule": true,                   // 允许导入 JSON 文件
+    "sourceMap": true                            // 生成 source map
+  },
+  "include": ["src/**/*"],                       // 包含的文件
+  "exclude": ["node_modules", "dist"]            // 排除的文件
+}
